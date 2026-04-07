@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Price,Stock
+101,Laptop,Electronics,55000,10
+102,Mouse,Electronics,500,50
+103,Keyboard,Electronics,1200,40
+104,Monitor,Electronics,8000,20
+105,Printer,Electronics,6000,15
+106,Tablet,Electronics,15000,25
+107,Headphones,Electronics,2000,30
+108,Speaker,Electronics,3000,18
+109,Webcam,Electronics,1500,22
+110,Hard Disk,Electronics,4000,12
